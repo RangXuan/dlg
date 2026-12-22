@@ -1,0 +1,6 @@
+[submodule "lifelong/third_party/argparse"]
+	path = lifelong/third_party/argparse
+	url = https://github.com/p-ranav/argparse.git
+[submodule "one-shot/third_party/argparse"]
+	path = one-shot/third_party/argparse
+	url = https://github.com/p-ranav/argparse.git
