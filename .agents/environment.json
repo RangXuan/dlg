@@ -1,0 +1,3 @@
+{
+  "install": "git submodule update --init --recursive && cmake -S one-shot -B one-shot/build && cmake --build one-shot/build --parallel \"$(nproc)\" && cmake -S lifelong -B lifelong/build && cmake --build lifelong/build --parallel \"$(nproc)\""
+}
